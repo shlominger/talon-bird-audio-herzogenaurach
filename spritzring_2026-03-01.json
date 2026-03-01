@@ -1,0 +1,262 @@
+{
+  "balkon_2026-03-01_09-00_teil1.wav": {
+    "European Robin": {
+      "count": 22,
+      "max_conf": 0.9525362849235535
+    },
+    "Great Tit": {
+      "count": 116,
+      "max_conf": 0.9927617907524109
+    },
+    "Eurasian Nuthatch": {
+      "count": 31,
+      "max_conf": 0.9997277855873108
+    },
+    "Common Wood-Pigeon": {
+      "count": 33,
+      "max_conf": 0.9684826135635376
+    },
+    "Mistle Thrush": {
+      "count": 2,
+      "max_conf": 0.3098614513874054
+    },
+    "Marsh Tit": {
+      "count": 10,
+      "max_conf": 0.7349295616149902
+    },
+    "Black Woodpecker": {
+      "count": 4,
+      "max_conf": 0.9480746388435364
+    },
+    "Coal Tit": {
+      "count": 1,
+      "max_conf": 0.2858857214450836
+    },
+    "Lesser Spotted Woodpecker": {
+      "count": 2,
+      "max_conf": 0.4123041331768036
+    },
+    "Great Spotted Woodpecker": {
+      "count": 20,
+      "max_conf": 0.8373415470123291
+    },
+    "Eurasian Blue Tit": {
+      "count": 9,
+      "max_conf": 0.9896330833435059
+    },
+    "Eurasian Wren": {
+      "count": 5,
+      "max_conf": 0.7482839226722717
+    },
+    "House Sparrow": {
+      "count": 6,
+      "max_conf": 0.7427853941917419
+    },
+    "Black Redstart": {
+      "count": 1,
+      "max_conf": 0.32614991068840027
+    },
+    "Stock Dove": {
+      "count": 1,
+      "max_conf": 0.5223482847213745
+    },
+    "Eurasian Blackbird": {
+      "count": 1,
+      "max_conf": 0.45843496918678284
+    },
+    "Dunnock": {
+      "count": 1,
+      "max_conf": 0.6318107843399048
+    }
+  },
+  "balkon_2026-03-01_10-11_teil2.wav": {
+    "Common Wood-Pigeon": {
+      "count": 43,
+      "max_conf": 0.9613238573074341
+    },
+    "Eurasian Nuthatch": {
+      "count": 44,
+      "max_conf": 0.9585469961166382
+    },
+    "House Sparrow": {
+      "count": 40,
+      "max_conf": 0.968729555606842
+    },
+    "Eurasian Collared-Dove": {
+      "count": 8,
+      "max_conf": 0.5993160605430603
+    },
+    "Eurasian Blue Tit": {
+      "count": 11,
+      "max_conf": 0.7988722920417786
+    },
+    "Eurasian Wren": {
+      "count": 16,
+      "max_conf": 0.9024544358253479
+    },
+    "Great Tit": {
+      "count": 68,
+      "max_conf": 0.9866657853126526
+    },
+    "Long-tailed Tit": {
+      "count": 1,
+      "max_conf": 0.4727640450000763
+    },
+    "Stock Dove": {
+      "count": 1,
+      "max_conf": 0.7797134518623352
+    },
+    "Great Spotted Woodpecker": {
+      "count": 15,
+      "max_conf": 0.8248924612998962
+    },
+    "Mistle Thrush": {
+      "count": 3,
+      "max_conf": 0.687019944190979
+    },
+    "Carrion Crow": {
+      "count": 2,
+      "max_conf": 0.2875366508960724
+    },
+    "Eurasian Bullfinch": {
+      "count": 1,
+      "max_conf": 0.47127899527549744
+    },
+    "Rook": {
+      "count": 1,
+      "max_conf": 0.44376111030578613
+    },
+    "Eurasian Jay": {
+      "count": 2,
+      "max_conf": 0.7935614585876465
+    },
+    "Rock Pigeon": {
+      "count": 2,
+      "max_conf": 0.4905504584312439
+    },
+    "Reed Bunting": {
+      "count": 1,
+      "max_conf": 0.2755362093448639
+    },
+    "Common Buzzard": {
+      "count": 2,
+      "max_conf": 0.91423499584198
+    },
+    "Eurasian Tree Sparrow": {
+      "count": 7,
+      "max_conf": 0.6709529161453247
+    },
+    "Northern Goshawk": {
+      "count": 1,
+      "max_conf": 0.7023566961288452
+    },
+    "Common Chaffinch": {
+      "count": 2,
+      "max_conf": 0.6602264046669006
+    }
+  },
+  "balkon_2026-03-01_11-13_teil3.wav": {
+    "Eurasian Nuthatch": {
+      "count": 42,
+      "max_conf": 0.9872794151306152
+    },
+    "Eurasian Blackbird": {
+      "count": 1,
+      "max_conf": 0.3873099982738495
+    },
+    "Eurasian Blue Tit": {
+      "count": 16,
+      "max_conf": 0.9520291686058044
+    },
+    "Great Tit": {
+      "count": 29,
+      "max_conf": 0.8404436707496643
+    },
+    "Common Chaffinch": {
+      "count": 1,
+      "max_conf": 0.44610053300857544
+    },
+    "Black Woodpecker": {
+      "count": 2,
+      "max_conf": 0.657595694065094
+    },
+    "Eurasian Treecreeper": {
+      "count": 1,
+      "max_conf": 0.30802470445632935
+    },
+    "Black Redstart": {
+      "count": 2,
+      "max_conf": 0.33363449573516846
+    },
+    "European Robin": {
+      "count": 12,
+      "max_conf": 0.9728869795799255
+    },
+    "European Goldfinch": {
+      "count": 1,
+      "max_conf": 0.3777467608451843
+    },
+    "Eurasian Jay": {
+      "count": 1,
+      "max_conf": 0.2743631899356842
+    },
+    "Mistle Thrush": {
+      "count": 1,
+      "max_conf": 0.8223105072975159
+    },
+    "Long-tailed Tit": {
+      "count": 7,
+      "max_conf": 0.7698391675949097
+    },
+    "European Greenfinch": {
+      "count": 2,
+      "max_conf": 0.612545907497406
+    }
+  },
+  "balkon_2026-03-01_12-02_teil4.wav": {
+    "Great Tit": {
+      "count": 113,
+      "max_conf": 0.9525875449180603
+    },
+    "Eurasian Blue Tit": {
+      "count": 16,
+      "max_conf": 0.931662380695343
+    },
+    "Eurasian Nuthatch": {
+      "count": 51,
+      "max_conf": 0.9976931214332581
+    },
+    "Rock Pigeon": {
+      "count": 1,
+      "max_conf": 0.365357905626297
+    },
+    "Long-tailed Tit": {
+      "count": 5,
+      "max_conf": 0.9752630591392517
+    },
+    "House Sparrow": {
+      "count": 19,
+      "max_conf": 0.9633783102035522
+    },
+    "Eurasian Tree Sparrow": {
+      "count": 2,
+      "max_conf": 0.3081032335758209
+    },
+    "Eurasian Treecreeper": {
+      "count": 1,
+      "max_conf": 0.3147488534450531
+    },
+    "Eurasian Magpie": {
+      "count": 1,
+      "max_conf": 0.4956245422363281
+    },
+    "Coal Tit": {
+      "count": 1,
+      "max_conf": 0.5364111065864563
+    },
+    "Common Buzzard": {
+      "count": 1,
+      "max_conf": 0.5087606906890869
+    }
+  }
+}
